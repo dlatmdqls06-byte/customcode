@@ -1,0 +1,75 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Global Options:
+    Fixed Frame: camera_init
+    Background Color: 35; 35; 35
+    Frame Rate: 20
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 1.0
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Estimated map
+    Enabled: true
+    Topic:
+      Value: /laser_cloud_map
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      Depth: 1
+    Style: Points
+    Size (Pixels): 3
+    Color Transformer: AxisColor
+    Position Transformer: XYZ
+  - Class: rviz_default_plugins/Path
+    Name: Estimated trajectory
+    Enabled: true
+    Topic:
+      Value: /aft_mapped_path
+    Color: 0; 220; 80
+    Line Style: Lines
+    Line Width: 0.03
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Sharp edge features
+    Enabled: true
+    Topic:
+      Value: /laser_cloud_sharp
+      Reliability Policy: Reliable
+      Depth: 1
+    Style: Points
+    Size (Pixels): 5
+    Color Transformer: FlatColor
+    Color: 255; 60; 20
+    Position Transformer: XYZ
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Plane features
+    Enabled: true
+    Topic:
+      Value: /laser_cloud_flat
+      Reliability Policy: Reliable
+      Depth: 1
+    Style: Points
+    Size (Pixels): 5
+    Color Transformer: FlatColor
+    Color: 20; 100; 255
+    Position Transformer: XYZ
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 30.0
+      Pitch: 0.8
+      Yaw: 0.7
+      Focal Point:
+        X: 0.0
+        Y: 0.0
+        Z: 0.0
+Window Geometry:
+  Width: 1280
+  Height: 800

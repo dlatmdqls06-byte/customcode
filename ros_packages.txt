@@ -1,0 +1,15 @@
+# Mission ROS/apt dependencies, one per line. Apply with setup/install_ros_deps.sh.
+ros-humble-ament-cmake
+ros-humble-launch
+ros-humble-launch-ros
+ros-humble-rclcpp
+ros-humble-sensor-msgs
+ros-humble-nav-msgs
+ros-humble-geometry-msgs
+ros-humble-tf2-ros
+ros-humble-tf2-geometry-msgs
+ros-humble-pcl-conversions
+libpcl-dev
+libopencv-dev
+libceres-dev
+libeigen3-dev
